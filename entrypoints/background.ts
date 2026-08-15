@@ -9,7 +9,7 @@ export default defineBackground({
       browser.contextMenus.removeAll(() => {
         browser.contextMenus.create({
           "id": "edgetts",
-          "title": "Speak with MS-Edge TTS",
+          "title": "使用 MS-Edge TTS 朗读",
           "contexts": ["selection"]
         });
       });

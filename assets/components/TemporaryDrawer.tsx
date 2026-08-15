@@ -17,21 +17,21 @@ export default function TemporaryDrawer(props: any) {
             >
                 <ArrowBackIosNew />
             </IconButton>
-            <Typography sx={{ position: 'fixed', top: '6%', left: '50%', transform: 'translate(-50%, -50%)' }} variant='h6'>About</Typography>
+            <Typography sx={{ position: 'fixed', top: '6%', left: '50%', transform: 'translate(-50%, -50%)' }} variant='h6'>关于</Typography>
             <Box sx={{ mx: 2, mt: 8 }}>
                 <Typography>
-                    Satisfied ?
+                    满意吗？
                     <br />
-                    ⭐ Rate us on <Link
+                    ⭐ 在 <Link
                         href={import.meta.env.CHROME ? 'https://chrome.google.com/webstore/detail/oajalfneblkfiejoadecnmodfpnaeblh' : 'https://addons.mozilla.org/en-US/firefox/addon/ms-edge-tts-text-to-speech/'}
                         target="_blank"
                     >
                         {import.meta.env.CHROME ? 'Chrome Web Store' : 'Mozilla Addons'}
-                    </Link>
+                    </Link> 上给我们评分
                     <br /><br />
-                    Not yet ?
+                    还不满意？
                     <br />
-                    ✨ Feature request / 🐞 Bug report :👉
+                    ✨ 功能建议 / 🐞 问题反馈：👉
                     <IconButton
                         size='small'
                         href='https://github.com/yacine-bens/MsEdge-TTS-Extension/issues/new/choose'
