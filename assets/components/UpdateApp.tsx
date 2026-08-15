@@ -37,7 +37,7 @@ function UpdateApp() {
             }}
         >
             <CssBaseline />
-            
+
             <Container maxWidth="md">
                 {/* Header */}
                 <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 4 }}>
@@ -49,7 +49,7 @@ function UpdateApp() {
                     </Box>
 
                     <Box sx={{ display: 'flex', gap: 1 }}>
-                        <Tooltip title={theme.palette.mode === 'dark' ? 'Light mode' : 'Dark mode'}>
+                        <Tooltip title={theme.palette.mode === 'dark' ? '浅色模式' : '深色模式'}>
                             <IconButton
                                 onClick={colorMode.toggleColorMode}
                                 sx={{
@@ -79,17 +79,17 @@ function UpdateApp() {
                     <Box sx={{ textAlign: 'center', mb: 4 }}>
                         <NewReleasesIcon sx={{ fontSize: 60, color: theme.palette.primary.main, mb: 2 }} />
                         <Typography variant="h4" component="h1" gutterBottom sx={{ fontWeight: 700 }}>
-                            Welcome to version {version}
+                            欢迎使用版本 {version}
                         </Typography>
                         <Typography variant="subtitle1" color="text.secondary">
-                            We've added some great new features to enhance your reading experience.
+                            我们添加了一些很棒的新功能，以提升您的阅读体验。
                         </Typography>
                     </Box>
 
                     <Divider sx={{ my: 3 }} />
 
                     <Typography variant="h6" gutterBottom sx={{ fontWeight: 600 }}>
-                        What's New:
+                        更新内容：
                     </Typography>
 
                     <List sx={{ width: '100%', bgcolor: 'background.paper', borderRadius: 2 }}>
@@ -97,9 +97,9 @@ function UpdateApp() {
                             <ListItemIcon>
                                 <OpenInNewIcon color="primary" />
                             </ListItemIcon>
-                            <ListItemText 
-                                primary="Open Reader in a New Tab" 
-                                secondary="You can now open the reader in a dedicated tab for a better reading experience." 
+                            <ListItemText
+                                primary="在新标签页中打开阅读器"
+                                secondary="现在可以在专用标签页中打开阅读器，获得更好的阅读体验。"
                             />
                         </ListItem>
                         <Divider component="li" />
@@ -107,9 +107,9 @@ function UpdateApp() {
                             <ListItemIcon>
                                 <VolumeUpIcon color="primary" />
                             </ListItemIcon>
-                            <ListItemText 
-                                primary="Read in Background" 
-                                secondary="Audio playback now continues in the background when using the reader tab." 
+                            <ListItemText
+                                primary="后台朗读"
+                                secondary="使用阅读器标签页时，音频播放现在可以在后台继续。"
                             />
                         </ListItem>
                          <Divider component="li" />
@@ -117,34 +117,34 @@ function UpdateApp() {
                             <ListItemIcon>
                                 <KeyboardIcon color="primary" />
                             </ListItemIcon>
-                            <ListItemText 
-                                primary="Customizable Keyboard Shortcuts" 
+                            <ListItemText
+                                primary="可自定义键盘快捷键"
                                 secondary={
                                     <Box component="span">
-                                        You can now customize the keyboard shortcuts.
+                                        现在可以自定义键盘快捷键。
                                         <Box sx={{ mt: 1 }}>
                                         {import.meta.env.FIREFOX ?
                                           <>
                                             <Typography variant="body2" color="text.secondary" sx={{ mb: 0.5 }}>
-                                                Default: <b>Ctrl+Shift+F</b> (Mac: <b>Command+Shift+F</b>)
+                                                默认：<b>Ctrl+Shift+F</b> (Mac: <b>Command+Shift+F</b>)
                                             </Typography>
                                             <Typography variant="body2" color="text.secondary">
-                                                Follow <Link href="https://support.mozilla.org/en-US/kb/manage-extension-shortcuts-firefox" underline="hover" target="_blank" rel="noopener noreferrer">Mozilla's instructions</Link> to change the hotkey
+                                                按照 <Link href="https://support.mozilla.org/en-US/kb/manage-extension-shortcuts-firefox" underline="hover" target="_blank" rel="noopener noreferrer">Mozilla 说明</Link> 更改快捷键
                                             </Typography>
                                           </> :
                                           <>
                                             <Typography variant="body2" color="text.secondary" sx={{ mb: 0.5 }}>
-                                                Default: <b>Ctrl+Shift+S</b> (Mac: <b>Command+Shift+S</b>)
+                                                默认：<b>Ctrl+Shift+S</b> (Mac: <b>Command+Shift+S</b>)
                                             </Typography>
                                             <Typography variant="body2" color="text.secondary">
-                                                Open <Box component="span" sx={{ fontFamily: 'monospace', backgroundColor: theme.palette.mode === 'dark' ? '#2a3441' : '#e0e0e0', px: 0.5, py: 0.25, borderRadius: '4px' }}>chrome://extensions/shortcuts</Box>
-                                                {" "}in a new tab to change the hotkey
+                                                打开 <Box component="span" sx={{ fontFamily: 'monospace', backgroundColor: theme.palette.mode === 'dark' ? '#2a3441' : '#e0e0e0', px: 0.5, py: 0.25, borderRadius: '4px' }}>chrome://extensions/shortcuts</Box>
+                                                {" "}在新标签页中更改快捷键
                                             </Typography>
                                           </>
                                         }
                                         </Box>
                                     </Box>
-                                } 
+                                }
                             />
                         </ListItem>
                     </List>
@@ -155,7 +155,7 @@ function UpdateApp() {
                             size="large"
                             onClick={handleOpenReader}
                             endIcon={<OpenInNewIcon />}
-                            sx={{ 
+                            sx={{
                                 py: 1.5,
                                 px: 4,
                                 borderRadius: 2,
@@ -168,7 +168,7 @@ function UpdateApp() {
                                 }
                             }}
                         >
-                            Open Reader
+                            打开阅读器
                         </Button>
                     </Box>
                 </Paper>

@@ -28,12 +28,12 @@ export default function ButtonAppBar(props: any) {
                     <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
                         MS Edge TTS
                     </Typography>
-                    <Tooltip title="Open Reader in New Tab">
+                    <Tooltip title="在新标签页中打开阅读器">
                         <IconButton color='inherit' size='large' onClick={onOpenReader}>
                             <OpenInNew />
                         </IconButton>
                     </Tooltip>
-                    <Tooltip title={colorMode === 'dark' ? 'Light mode' : 'Dark mode'}>
+                    <Tooltip title={colorMode === 'dark' ? '浅色模式' : '深色模式'}>
                         <IconButton color='inherit' size='large' onClick={toggleColorMode}>
                             {colorMode === 'dark' ? <Brightness7 /> : <Brightness4 />}
                         </IconButton>

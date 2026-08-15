@@ -58,13 +58,13 @@ const alertReducer = (state: any, action: any) => {
         case 'close_alert':
             return { ...state, open: false };
         case 'voices_error':
-            return { open: true, alert: { severity: 'error', msg: 'Error occured while loading voices' } };
+            return { open: true, alert: { severity: 'error', msg: '加载语音列表时出错' } };
         case 'audio_error':
-            return { open: true, alert: { severity: 'error', msg: 'Error occured while generating audio' } };
+            return { open: true, alert: { severity: 'error', msg: '生成音频时出错' } };
         case 'generate_audio':
-            return { open: true, alert: { severity: 'info', msg: 'Generating audio...', icon: 'circular-progress' } };
+            return { open: true, alert: { severity: 'info', msg: '正在生成音频...', icon: 'circular-progress' } };
         case 'no_voice_selected':
-            return { open: true, alert: { severity: 'warning', msg: 'Please select a voice' } };
+            return { open: true, alert: { severity: 'warning', msg: '请选择语音' } };
         default:
             return state;
     }
@@ -226,19 +226,19 @@ function ReaderApp() {
             }}
         >
             <CssBaseline />
-            
+
             <Container maxWidth="md">
                 {/* Header */}
                 <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 4 }}>
                     <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
                         <VolumeUpIcon sx={{ color: 'white', fontSize: 32 }} />
                         <Typography variant="h5" sx={{ color: 'white', fontWeight: 600, letterSpacing: '-0.5px' }}>
-                            MS Edge TTS Reader
+                            MS Edge TTS 阅读器
                         </Typography>
                     </Box>
 
                     <Box sx={{ display: 'flex', gap: 1 }}>
-                        <Tooltip title={theme.palette.mode === 'dark' ? 'Light mode' : 'Dark mode'}>
+                        <Tooltip title={theme.palette.mode === 'dark' ? '浅色模式' : '深色模式'}>
                             <IconButton
                                 onClick={colorMode.toggleColorMode}
                                 sx={{
@@ -266,9 +266,9 @@ function ReaderApp() {
                     }}
                 >
                     <Grid container spacing={3}>
-                        {/* Voice Selection and Settings - Collapsible */}
+                        {/* 语音选择 and Settings - Collapsible */}
                         <Grid size={12}>
-                            <Accordion 
+                            <Accordion
                                 defaultExpanded={false}
                                 sx={{
                                     bgcolor: theme.palette.mode === 'dark' ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.03)',
@@ -289,73 +289,73 @@ function ReaderApp() {
                                     }}
                                 >
                                     <Typography variant="subtitle2" sx={{ fontWeight: 600, color: 'text.secondary', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                                        Voice Configuration
+                                        语音配置
                                     </Typography>
                                 </AccordionSummary>
                                 <AccordionDetails sx={{ pt: 0, pb: 3 }}>
                                     <Grid container spacing={3}>
-                                        {/* Voice Selection */}
+                                        {/* 语音选择 */}
                                         <Grid size={12}>
                                             <Typography variant="body2" sx={{ mb: 2, fontWeight: 600, color: 'text.secondary' }}>
-                                                Voice Selection
+                                                语音选择
                                             </Typography>
                                             <Grid container spacing={2}>
                                                 <Grid size={{ xs: 12, md: 4 }}>
-                                                    <SelectAutocomplete 
-                                                        options={languages} 
-                                                        label="Language" 
-                                                        loading={voicesLoading} 
-                                                        value={voiceState.language} 
-                                                        onChange={(e: any, value: string) => handleChange(value, 'select_language')} 
+                                                    <SelectAutocomplete
+                                                        options={languages}
+                                                        label="语言"
+                                                        loading={voicesLoading}
+                                                        value={voiceState.language}
+                                                        onChange={(e: any, value: string) => handleChange(value, 'select_language')}
                                                     />
                                                 </Grid>
                                                 <Grid size={{ xs: 12, md: 4 }}>
-                                                    <SelectAutocomplete 
-                                                        options={countries} 
-                                                        label="Country" 
-                                                        value={voiceState.country} 
-                                                        onChange={(e: any, value: string) => handleChange(value, 'select_country')} 
-                                                        isDisabled={!voiceState.language.length} 
+                                                    <SelectAutocomplete
+                                                        options={countries}
+                                                        label="国家/地区"
+                                                        value={voiceState.country}
+                                                        onChange={(e: any, value: string) => handleChange(value, 'select_country')}
+                                                        isDisabled={!voiceState.language.length}
                                                     />
                                                 </Grid>
                                                 <Grid size={{ xs: 12, md: 4 }}>
-                                                    <SelectAutocomplete 
-                                                        options={Object.keys(voices)} 
-                                                        label="Voice" 
-                                                        value={voiceState.voice && voiceState.voice.name} 
-                                                        onChange={(e: any, value: string) => handleChange(voices[value], 'select_voice')} 
-                                                        isDisabled={!voiceState.country.length} 
+                                                    <SelectAutocomplete
+                                                        options={Object.keys(voices)}
+                                                        label="语音"
+                                                        value={voiceState.voice && voiceState.voice.name}
+                                                        onChange={(e: any, value: string) => handleChange(voices[value], 'select_voice')}
+                                                        isDisabled={!voiceState.country.length}
                                                     />
                                                 </Grid>
                                             </Grid>
                                         </Grid>
 
-                                        {/* Voice Settings */}
+                                        {/* 语音设置 */}
                                         <Grid size={12}>
                                             <Typography variant="body2" sx={{ mb: 2, fontWeight: 600, color: 'text.secondary' }}>
-                                                Voice Settings
+                                                语音设置
                                             </Typography>
                                             <Grid container spacing={3}>
                                                 <Grid size={{ xs: 12, md: 6 }}>
-                                                    <CustomSlider 
-                                                        value={settings.rate} 
-                                                        labels={['Slow', 'Default', 'Fast']} 
-                                                        min={-50} 
-                                                        max={50} 
-                                                        defaultValue={0} 
-                                                        label='Rate' 
-                                                        onChange={(e: any, value: number) => handleSliderChange(value, 'set_rate')} 
+                                                    <CustomSlider
+                                                        value={settings.rate}
+                                                        labels={['慢', '默认', '快']}
+                                                        min={-50}
+                                                        max={50}
+                                                        defaultValue={0}
+                                                        label='语速'
+                                                        onChange={(e: any, value: number) => handleSliderChange(value, 'set_rate')}
                                                     />
                                                 </Grid>
                                                 <Grid size={{ xs: 12, md: 6 }}>
-                                                    <CustomSlider 
-                                                        value={settings.pitch} 
-                                                        labels={['Low', 'Default', 'High']} 
-                                                        min={-50} 
-                                                        max={50} 
-                                                        defaultValue={0} 
-                                                        label='Pitch' 
-                                                        onChange={(e: any, value: number) => handleSliderChange(value, 'set_pitch')} 
+                                                    <CustomSlider
+                                                        value={settings.pitch}
+                                                        labels={['低', '默认', '高']}
+                                                        min={-50}
+                                                        max={50}
+                                                        defaultValue={0}
+                                                        label='音调'
+                                                        onChange={(e: any, value: number) => handleSliderChange(value, 'set_pitch')}
                                                     />
                                                 </Grid>
                                             </Grid>
@@ -368,13 +368,13 @@ function ReaderApp() {
                         {/* Text Input */}
                         <Grid size={12}>
                             <Typography variant="subtitle2" sx={{ mb: 2, fontWeight: 600, color: 'text.secondary', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                                Text to Read
+                                朗读文本
                             </Typography>
                             <TextField
                                 value={text}
                                 onChange={handleTextChange}
                                 fullWidth
-                                placeholder='Enter or select text to be spoken...'
+                                placeholder='请输入或选择要朗读的文本...'
                                 multiline
                                 minRows={6}
                                 maxRows={15}
@@ -396,7 +396,7 @@ function ReaderApp() {
                                 disabled={audioLoading || !voiceState.voice || !text.trim().length}
                                 fullWidth
                                 onClick={handleSubmit}
-                                sx={{ 
+                                sx={{
                                     py: 1.5,
                                     borderRadius: 2,
                                     fontSize: '1rem',
@@ -411,14 +411,14 @@ function ReaderApp() {
                                     }
                                 }}
                             >
-                                Generate Audio
+                                生成音频
                             </Button>
                         </Grid>
 
-                        {/* Audio Player */}
+                        {/* 音频播放器 */}
                         <Grid size={12}>
                             <Typography variant="subtitle2" sx={{ mb: 2, fontWeight: 600, color: 'text.secondary', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                                Audio Player
+                                音频播放器
                             </Typography>
                             <Box
                                 sx={{
@@ -433,24 +433,24 @@ function ReaderApp() {
 
                         {/* Feedback Section */}
                         <Grid size={12}>
-                            <Box sx={{ 
-                                p: 3, 
+                            <Box sx={{
+                                p: 3,
                                 borderRadius: 2,
                                 bgcolor: theme.palette.mode === 'dark' ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.03)',
                             }}>
                                 <Typography sx={{ mb: 1 }}>
-                                    Satisfied ?
+                                    满意吗？
                                     <br />
-                                    ⭐ Rate us on <Link
+                                    ⭐ 在 <Link
                                         href={import.meta.env.CHROME ? 'https://chrome.google.com/webstore/detail/oajalfneblkfiejoadecnmodfpnaeblh' : 'https://addons.mozilla.org/en-US/firefox/addon/ms-edge-tts-text-to-speech/'}
                                         target="_blank"
                                     >
                                         {import.meta.env.CHROME ? 'Chrome Web Store' : 'Mozilla Addons'}
-                                    </Link>
+                                    </Link> 上给我们评分
                                     <br /><br />
-                                    Not yet ?
+                                    还不满意？
                                     <br />
-                                    ✨ Feature request / 🐞 Bug report :👉
+                                    ✨ 功能建议 / 🐞 问题反馈：👉
                                     <IconButton
                                         size='small'
                                         href='https://github.com/yacine-bens/MsEdge-TTS-Extension/issues/new/choose'

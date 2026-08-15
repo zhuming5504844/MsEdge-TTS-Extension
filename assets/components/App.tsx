@@ -56,13 +56,13 @@ const alertReducer = (state: any, action: any) => {
         case 'close_alert':
             return { ...state, open: false };
         case 'voices_error':
-            return { open: true, alert: { severity: 'error', msg: 'Error occured while loading voices' } };
+            return { open: true, alert: { severity: 'error', msg: '加载语音列表时出错' } };
         case 'audio_error':
-            return { open: true, alert: { severity: 'error', msg: 'Error occured while generating audio' } };
+            return { open: true, alert: { severity: 'error', msg: '生成音频时出错' } };
         case 'generate_audio':
-            return { open: true, alert: { severity: 'info', msg: 'Generating audio...', icon: 'circular-progress' } };
+            return { open: true, alert: { severity: 'info', msg: '正在生成音频...', icon: 'circular-progress' } };
         case 'no_voice_selected':
-            return { open: true, alert: { severity: 'warning', msg: 'Please select a voice' } };
+            return { open: true, alert: { severity: 'warning', msg: '请选择语音' } };
         default:
             return state;
     }
@@ -213,16 +213,16 @@ function App() {
         <>
             <CssBaseline />
             <TemporaryDrawer open={isDrawerOpen} toggleDrawer={toggleDrawer} />
-            <ButtonAppBar 
-                menuClick={() => toggleDrawer(true)} 
-                toggleColorMode={colorMode.toggleColorMode} 
+            <ButtonAppBar
+                menuClick={() => toggleDrawer(true)}
+                toggleColorMode={colorMode.toggleColorMode}
                 colorMode={theme.palette.mode}
                 onOpenReader={handleOpenReader}
             />
             <Grid container margin={1} rowSpacing={2} columns={1}>
-                {/* Voice Configuration Accordion */}
+                {/* 语音配置 Accordion */}
                 <Grid size={1}>
-                    <Accordion 
+                    <Accordion
                         defaultExpanded={false}
                         sx={{
                             bgcolor: theme.palette.mode === 'dark' ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.03)',
@@ -243,73 +243,73 @@ function App() {
                             }}
                         >
                             <Typography variant="subtitle2" sx={{ fontWeight: 600, color: 'text.secondary', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                                Voice Configuration
+                                语音配置
                             </Typography>
                         </AccordionSummary>
                         <AccordionDetails sx={{ pt: 0, pb: 2 }}>
                             <Grid container spacing={2}>
-                                {/* Voice Selection */}
+                                {/* 语音选择 */}
                                 <Grid size={12}>
                                     <Typography variant="body2" sx={{ mb: 1.5, fontWeight: 600, color: 'text.secondary' }}>
-                                        Voice Selection
+                                        语音选择
                                     </Typography>
                                     <Grid container spacing={2}>
                                         <Grid size={12}>
-                                            <SelectAutocomplete 
-                                                options={languages} 
-                                                label="Language" 
-                                                loading={voicesLoading} 
-                                                value={voiceState.language} 
-                                                onChange={(e: any, value: string) => handleChange(value, 'select_language')} 
+                                            <SelectAutocomplete
+                                                options={languages}
+                                                label="语言"
+                                                loading={voicesLoading}
+                                                value={voiceState.language}
+                                                onChange={(e: any, value: string) => handleChange(value, 'select_language')}
                                             />
                                         </Grid>
                                         <Grid size={12}>
-                                            <SelectAutocomplete 
-                                                options={countries} 
-                                                label="Country" 
-                                                value={voiceState.country} 
-                                                onChange={(e: any, value: string) => handleChange(value, 'select_country')} 
-                                                isDisabled={!voiceState.language.length} 
+                                            <SelectAutocomplete
+                                                options={countries}
+                                                label="国家/地区"
+                                                value={voiceState.country}
+                                                onChange={(e: any, value: string) => handleChange(value, 'select_country')}
+                                                isDisabled={!voiceState.language.length}
                                             />
                                         </Grid>
                                         <Grid size={12}>
-                                            <SelectAutocomplete 
-                                                options={Object.keys(voices)} 
-                                                label="Voice" 
-                                                value={voiceState.voice && voiceState.voice.name} 
-                                                onChange={(e: any, value: string) => handleChange(voices[value], 'select_voice')} 
-                                                isDisabled={!voiceState.country.length} 
+                                            <SelectAutocomplete
+                                                options={Object.keys(voices)}
+                                                label="语音"
+                                                value={voiceState.voice && voiceState.voice.name}
+                                                onChange={(e: any, value: string) => handleChange(voices[value], 'select_voice')}
+                                                isDisabled={!voiceState.country.length}
                                             />
                                         </Grid>
                                     </Grid>
                                 </Grid>
 
-                                {/* Voice Settings */}
+                                {/* 语音设置 */}
                                 <Grid size={12}>
                                     <Typography variant="body2" sx={{ mb: 1.5, mt: 1, fontWeight: 600, color: 'text.secondary' }}>
-                                        Voice Settings
+                                        语音设置
                                     </Typography>
                                     <Grid container spacing={2}>
                                         <Grid size={12}>
-                                            <CustomSlider 
-                                                value={settings.rate} 
-                                                labels={['Slow', 'Default', 'Fast']} 
-                                                min={-50} 
-                                                max={50} 
-                                                defaultValue={0} 
-                                                label='Rate' 
-                                                onChange={(e: any, value: number) => handleSliderChange(value, 'set_rate')} 
+                                            <CustomSlider
+                                                value={settings.rate}
+                                                labels={['慢', '默认', '快']}
+                                                min={-50}
+                                                max={50}
+                                                defaultValue={0}
+                                                label='语速'
+                                                onChange={(e: any, value: number) => handleSliderChange(value, 'set_rate')}
                                             />
                                         </Grid>
                                         <Grid size={12}>
-                                            <CustomSlider 
-                                                value={settings.pitch} 
-                                                labels={['Low', 'Default', 'High']} 
-                                                min={-50} 
-                                                max={50} 
-                                                defaultValue={0} 
-                                                label='Pitch' 
-                                                onChange={(e: any, value: number) => handleSliderChange(value, 'set_pitch')} 
+                                            <CustomSlider
+                                                value={settings.pitch}
+                                                labels={['低', '默认', '高']}
+                                                min={-50}
+                                                max={50}
+                                                defaultValue={0}
+                                                label='音调'
+                                                onChange={(e: any, value: number) => handleSliderChange(value, 'set_pitch')}
                                             />
                                         </Grid>
                                     </Grid>
@@ -324,8 +324,8 @@ function App() {
                         value={text}
                         onChange={handleTextChange}
                         fullWidth
-                        label='Text'
-                        placeholder='Enter text to be spoken'
+                        label='文本'
+                        placeholder='请输入要朗读的文本'
                         multiline
                         minRows={3}
                         maxRows={20}
@@ -339,7 +339,7 @@ function App() {
                         fullWidth
                         onClick={handleSubmit}
                     >
-                        Generate Audio
+                        生成音频
                     </Button>
                 </Grid>
                 <Grid size={1}>

@@ -1,6 +1,6 @@
 export default {
-    "Afrikaans": {
-        "South Africa": {
+    "南非荷兰语": {
+        "南非": {
             "Adri": {
                 "name": "Adri",
                 "shortName": "af-ZA-AdriNeural"
@@ -11,8 +11,8 @@ export default {
             }
         }
     },
-    "Albanian": {
-        "Albania": {
+    "阿尔巴尼亚语": {
+        "阿尔巴尼亚": {
             "Anila": {
                 "name": "Anila",
                 "shortName": "sq-AL-AnilaNeural"
@@ -23,8 +23,8 @@ export default {
             }
         }
     },
-    "Amharic": {
-        "Ethiopia": {
+    "阿姆哈拉语": {
+        "埃塞俄比亚": {
             "Ameha": {
                 "name": "Ameha",
                 "shortName": "am-ET-AmehaNeural"
@@ -35,8 +35,8 @@ export default {
             }
         }
     },
-    "Arabic": {
-        "Algeria": {
+    "阿拉伯语": {
+        "阿尔及利亚": {
             "Amina": {
                 "name": "Amina",
                 "shortName": "ar-DZ-AminaNeural"
@@ -46,7 +46,7 @@ export default {
                 "shortName": "ar-DZ-IsmaelNeural"
             }
         },
-        "Bahrain": {
+        "巴林": {
             "Ali": {
                 "name": "Ali",
                 "shortName": "ar-BH-AliNeural"
@@ -56,7 +56,7 @@ export default {
                 "shortName": "ar-BH-LailaNeural"
             }
         },
-        "Egypt": {
+        "埃及": {
             "Salma": {
                 "name": "Salma",
                 "shortName": "ar-EG-SalmaNeural"
@@ -66,7 +66,7 @@ export default {
                 "shortName": "ar-EG-ShakirNeural"
             }
         },
-        "Iraq": {
+        "伊拉克": {
             "Bassel": {
                 "name": "Bassel",
                 "shortName": "ar-IQ-BasselNeural"
@@ -76,7 +76,7 @@ export default {
                 "shortName": "ar-IQ-RanaNeural"
             }
         },
-        "Jordan": {
+        "约旦": {
             "Sana": {
                 "name": "Sana",
                 "shortName": "ar-JO-SanaNeural"
@@ -86,7 +86,7 @@ export default {
                 "shortName": "ar-JO-TaimNeural"
             }
         },
-        "Kuwait": {
+        "科威特": {
             "Fahed": {
                 "name": "Fahed",
                 "shortName": "ar-KW-FahedNeural"
@@ -96,7 +96,7 @@ export default {
                 "shortName": "ar-KW-NouraNeural"
             }
         },
-        "Lebanon": {
+        "黎巴嫩": {
             "Layla": {
                 "name": "Layla",
                 "shortName": "ar-LB-LaylaNeural"
@@ -106,7 +106,7 @@ export default {
                 "shortName": "ar-LB-RamiNeural"
             }
         },
-        "Libya": {
+        "利比亚": {
             "Iman": {
                 "name": "Iman",
                 "shortName": "ar-LY-ImanNeural"
@@ -116,7 +116,7 @@ export default {
                 "shortName": "ar-LY-OmarNeural"
             }
         },
-        "Morocco": {
+        "摩洛哥": {
             "Jamal": {
                 "name": "Jamal",
                 "shortName": "ar-MA-JamalNeural"
@@ -126,7 +126,7 @@ export default {
                 "shortName": "ar-MA-MounaNeural"
             }
         },
-        "Oman": {
+        "阿曼": {
             "Abdullah": {
                 "name": "Abdullah",
                 "shortName": "ar-OM-AbdullahNeural"
@@ -136,7 +136,7 @@ export default {
                 "shortName": "ar-OM-AyshaNeural"
             }
         },
-        "Qatar": {
+        "卡塔尔": {
             "Amal": {
                 "name": "Amal",
                 "shortName": "ar-QA-AmalNeural"
@@ -146,7 +146,7 @@ export default {
                 "shortName": "ar-QA-MoazNeural"
             }
         },
-        "Saudi Arabia": {
+        "沙特阿拉伯": {
             "Hamed": {
                 "name": "Hamed",
                 "shortName": "ar-SA-HamedNeural"
@@ -156,7 +156,7 @@ export default {
                 "shortName": "ar-SA-ZariyahNeural"
             }
         },
-        "Syria": {
+        "叙利亚": {
             "Amany": {
                 "name": "Amany",
                 "shortName": "ar-SY-AmanyNeural"
@@ -166,7 +166,7 @@ export default {
                 "shortName": "ar-SY-LaithNeural"
             }
         },
-        "Tunisia": {
+        "突尼斯": {
             "Hedi": {
                 "name": "Hedi",
                 "shortName": "ar-TN-HediNeural"
@@ -176,7 +176,7 @@ export default {
                 "shortName": "ar-TN-ReemNeural"
             }
         },
-        "United Arab Emirates": {
+        "阿拉伯联合酋长国": {
             "Fatima": {
                 "name": "Fatima",
                 "shortName": "ar-AE-FatimaNeural"
@@ -186,7 +186,7 @@ export default {
                 "shortName": "ar-AE-HamdanNeural"
             }
         },
-        "Yemen": {
+        "也门": {
             "Maryam": {
                 "name": "Maryam",
                 "shortName": "ar-YE-MaryamNeural"
@@ -197,8 +197,8 @@ export default {
             }
         }
     },
-    "Azerbaijani": {
-        "Azerbaijan": {
+    "阿塞拜疆语": {
+        "阿塞拜疆": {
             "Babek": {
                 "name": "Babek",
                 "shortName": "az-AZ-BabekNeural"
@@ -209,8 +209,8 @@ export default {
             }
         }
     },
-    "Bangla": {
-        "Bangladesh": {
+    "孟加拉语": {
+        "孟加拉国": {
             "Nabanita": {
                 "name": "Nabanita",
                 "shortName": "bn-BD-NabanitaNeural"
@@ -220,37 +220,37 @@ export default {
                 "shortName": "bn-BD-PradeepNeural"
             }
         },
-        "India": {
+        "印度": {
             "Bashkar": {
                 "name": "Bashkar",
                 "shortName": "bn-IN-BashkarNeural"
             }
         }
     },
-    "Bengali": {
-        "India": {
+    "孟加拉语（Bengali）": {
+        "印度": {
             "Tanishaa": {
                 "name": "Tanishaa",
                 "shortName": "bn-IN-TanishaaNeural"
             }
         }
     },
-    "Bosnian": {
-        "Bosnia and Herzegovina": {
+    "波斯尼亚语": {
+        "波斯尼亚和黑塞哥维那": {
             "Vesna": {
                 "name": "Vesna",
                 "shortName": "bs-BA-VesnaNeural"
             }
         },
-        "Bosnia": {
+        "波斯尼亚和黑塞哥维那（Bosnia）": {
             "Goran": {
                 "name": "Goran",
                 "shortName": "bs-BA-GoranNeural"
             }
         }
     },
-    "Bulgarian": {
-        "Bulgaria": {
+    "保加利亚语": {
+        "保加利亚": {
             "Borislav": {
                 "name": "Borislav",
                 "shortName": "bg-BG-BorislavNeural"
@@ -261,8 +261,8 @@ export default {
             }
         }
     },
-    "Burmese": {
-        "Myanmar": {
+    "缅甸语": {
+        "缅甸": {
             "Nilar": {
                 "name": "Nilar",
                 "shortName": "my-MM-NilarNeural"
@@ -273,8 +273,8 @@ export default {
             }
         }
     },
-    "Catalan": {
-        "Spain": {
+    "加泰罗尼亚语": {
+        "西班牙": {
             "Enric": {
                 "name": "Enric",
                 "shortName": "ca-ES-EnricNeural"
@@ -285,14 +285,14 @@ export default {
             }
         }
     },
-    "Chinese": {
-        "Cantonese Traditional": {
+    "中文": {
+        "中国香港特别行政区": {
             "HiuGaai": {
                 "name": "HiuGaai",
                 "shortName": "zh-HK-HiuGaaiNeural"
             }
         },
-        "Hong Kong SAR": {
+        "中国香港特别行政区（Hong Kong SAR）": {
             "HiuMaan": {
                 "name": "HiuMaan",
                 "shortName": "zh-HK-HiuMaanNeural"
@@ -302,7 +302,7 @@ export default {
                 "shortName": "zh-HK-WanLungNeural"
             }
         },
-        "Mainland": {
+        "中国": {
             "Xiaoxiao": {
                 "name": "Xiaoxiao",
                 "shortName": "zh-CN-XiaoxiaoNeural"
@@ -328,13 +328,13 @@ export default {
                 "shortName": "zh-CN-YunyangNeural"
             }
         },
-        "Northeastern Mandarin": {
+        "中国（Northeastern Mandarin）": {
             "Xiaobei": {
                 "name": "Xiaobei",
                 "shortName": "zh-CN-liaoning-XiaobeiNeural"
             }
         },
-        "Taiwan": {
+        "台湾": {
             "HsiaoChen": {
                 "name": "HsiaoChen",
                 "shortName": "zh-TW-HsiaoChenNeural"
@@ -344,21 +344,21 @@ export default {
                 "shortName": "zh-TW-YunJheNeural"
             }
         },
-        "Taiwanese Mandarin": {
+        "台湾（Taiwanese Mandarin）": {
             "HsiaoYu": {
                 "name": "HsiaoYu",
                 "shortName": "zh-TW-HsiaoYuNeural"
             }
         },
-        "Zhongyuan Mandarin Shaanxi": {
+        "中国（Zhongyuan Mandarin Shaanxi）": {
             "Xiaoni": {
                 "name": "Xiaoni",
                 "shortName": "zh-CN-shaanxi-XiaoniNeural"
             }
         }
     },
-    "Croatian": {
-        "Croatia": {
+    "克罗地亚语": {
+        "克罗地亚": {
             "Gabrijela": {
                 "name": "Gabrijela",
                 "shortName": "hr-HR-GabrijelaNeural"
@@ -369,8 +369,8 @@ export default {
             }
         }
     },
-    "Czech": {
-        "Czech": {
+    "捷克语": {
+        "捷克": {
             "Antonin": {
                 "name": "Antonin",
                 "shortName": "cs-CZ-AntoninNeural"
@@ -381,8 +381,8 @@ export default {
             }
         }
     },
-    "Danish": {
-        "Denmark": {
+    "丹麦语": {
+        "丹麦": {
             "Christel": {
                 "name": "Christel",
                 "shortName": "da-DK-ChristelNeural"
@@ -393,8 +393,8 @@ export default {
             }
         }
     },
-    "Dutch": {
-        "Belgium": {
+    "荷兰语": {
+        "比利时": {
             "Arnaud": {
                 "name": "Arnaud",
                 "shortName": "nl-BE-ArnaudNeural"
@@ -404,7 +404,7 @@ export default {
                 "shortName": "nl-BE-DenaNeural"
             }
         },
-        "Netherlands": {
+        "荷兰": {
             "Colette": {
                 "name": "Colette",
                 "shortName": "nl-NL-ColetteNeural"
@@ -419,8 +419,8 @@ export default {
             }
         }
     },
-    "English": {
-        "Australia": {
+    "英语": {
+        "澳大利亚": {
             "Natasha": {
                 "name": "Natasha",
                 "shortName": "en-AU-NatashaNeural"
@@ -430,7 +430,7 @@ export default {
                 "shortName": "en-AU-WilliamNeural"
             }
         },
-        "Canada": {
+        "加拿大": {
             "Clara": {
                 "name": "Clara",
                 "shortName": "en-CA-ClaraNeural"
@@ -440,19 +440,19 @@ export default {
                 "shortName": "en-CA-LiamNeural"
             }
         },
-        "Hong Kong SAR": {
+        "中国香港特别行政区": {
             "Yan": {
                 "name": "Yan",
                 "shortName": "en-HK-YanNeural"
             }
         },
-        "Hongkong": {
+        "中国香港特别行政区（Hongkong）": {
             "Sam": {
                 "name": "Sam",
                 "shortName": "en-HK-SamNeural"
             }
         },
-        "India": {
+        "印度": {
             "Neerja (Preview)": {
                 "name": "Neerja (Preview)",
                 "shortName": "en-IN-NeerjaExpressiveNeural"
@@ -466,7 +466,7 @@ export default {
                 "shortName": "en-IN-PrabhatNeural"
             }
         },
-        "Ireland": {
+        "爱尔兰": {
             "Connor": {
                 "name": "Connor",
                 "shortName": "en-IE-ConnorNeural"
@@ -476,7 +476,7 @@ export default {
                 "shortName": "en-IE-EmilyNeural"
             }
         },
-        "Kenya": {
+        "肯尼亚": {
             "Asilia": {
                 "name": "Asilia",
                 "shortName": "en-KE-AsiliaNeural"
@@ -486,7 +486,7 @@ export default {
                 "shortName": "en-KE-ChilembaNeural"
             }
         },
-        "New Zealand": {
+        "新西兰": {
             "Mitchell": {
                 "name": "Mitchell",
                 "shortName": "en-NZ-MitchellNeural"
@@ -496,7 +496,7 @@ export default {
                 "shortName": "en-NZ-MollyNeural"
             }
         },
-        "Nigeria": {
+        "尼日利亚": {
             "Abeo": {
                 "name": "Abeo",
                 "shortName": "en-NG-AbeoNeural"
@@ -506,7 +506,7 @@ export default {
                 "shortName": "en-NG-EzinneNeural"
             }
         },
-        "Philippines": {
+        "菲律宾": {
             "James": {
                 "name": "James",
                 "shortName": "en-PH-JamesNeural"
@@ -516,7 +516,7 @@ export default {
                 "shortName": "en-PH-RosaNeural"
             }
         },
-        "Singapore": {
+        "新加坡": {
             "Luna": {
                 "name": "Luna",
                 "shortName": "en-SG-LunaNeural"
@@ -526,7 +526,7 @@ export default {
                 "shortName": "en-SG-WayneNeural"
             }
         },
-        "United States": {
+        "美国": {
             "AvaMultilingual": {
                 "name": "AvaMultilingual",
                 "shortName": "en-US-AvaMultilingualNeural"
@@ -596,7 +596,7 @@ export default {
                 "shortName": "en-US-SteffanNeural"
             }
         },
-        "South Africa": {
+        "南非": {
             "Leah": {
                 "name": "Leah",
                 "shortName": "en-ZA-LeahNeural"
@@ -606,7 +606,7 @@ export default {
                 "shortName": "en-ZA-LukeNeural"
             }
         },
-        "Tanzania": {
+        "坦桑尼亚": {
             "Elimu": {
                 "name": "Elimu",
                 "shortName": "en-TZ-ElimuNeural"
@@ -616,7 +616,7 @@ export default {
                 "shortName": "en-TZ-ImaniNeural"
             }
         },
-        "United Kingdom": {
+        "英国": {
             "Libby": {
                 "name": "Libby",
                 "shortName": "en-GB-LibbyNeural"
@@ -639,8 +639,8 @@ export default {
             }
         }
     },
-    "Estonian": {
-        "Estonia": {
+    "爱沙尼亚语": {
+        "爱沙尼亚": {
             "Anu": {
                 "name": "Anu",
                 "shortName": "et-EE-AnuNeural"
@@ -651,8 +651,8 @@ export default {
             }
         }
     },
-    "Filipino": {
-        "Philippines": {
+    "菲律宾语": {
+        "菲律宾": {
             "Angelo": {
                 "name": "Angelo",
                 "shortName": "fil-PH-AngeloNeural"
@@ -663,8 +663,8 @@ export default {
             }
         }
     },
-    "Finnish": {
-        "Finland": {
+    "芬兰语": {
+        "芬兰": {
             "Harri": {
                 "name": "Harri",
                 "shortName": "fi-FI-HarriNeural"
@@ -675,8 +675,8 @@ export default {
             }
         }
     },
-    "French": {
-        "Belgium": {
+    "法语": {
+        "比利时": {
             "Charline": {
                 "name": "Charline",
                 "shortName": "fr-BE-CharlineNeural"
@@ -686,7 +686,7 @@ export default {
                 "shortName": "fr-BE-GerardNeural"
             }
         },
-        "Canada": {
+        "加拿大": {
             "Thierry": {
                 "name": "Thierry",
                 "shortName": "fr-CA-ThierryNeural"
@@ -704,7 +704,7 @@ export default {
                 "shortName": "fr-CA-SylvieNeural"
             }
         },
-        "France": {
+        "法国": {
             "VivienneMultilingual": {
                 "name": "VivienneMultilingual",
                 "shortName": "fr-FR-VivienneMultilingualNeural"
@@ -726,7 +726,7 @@ export default {
                 "shortName": "fr-FR-HenriNeural"
             }
         },
-        "Switzerland": {
+        "瑞士": {
             "Ariane": {
                 "name": "Ariane",
                 "shortName": "fr-CH-ArianeNeural"
@@ -737,8 +737,8 @@ export default {
             }
         }
     },
-    "Galician": {
-        "Spain": {
+    "加利西亚语": {
+        "西班牙": {
             "Roi": {
                 "name": "Roi",
                 "shortName": "gl-ES-RoiNeural"
@@ -749,8 +749,8 @@ export default {
             }
         }
     },
-    "Georgian": {
-        "Georgia": {
+    "格鲁吉亚语": {
+        "格鲁吉亚": {
             "Eka": {
                 "name": "Eka",
                 "shortName": "ka-GE-EkaNeural"
@@ -761,8 +761,8 @@ export default {
             }
         }
     },
-    "German": {
-        "Austria": {
+    "德语": {
+        "奥地利": {
             "Ingrid": {
                 "name": "Ingrid",
                 "shortName": "de-AT-IngridNeural"
@@ -772,7 +772,7 @@ export default {
                 "shortName": "de-AT-JonasNeural"
             }
         },
-        "Germany": {
+        "德国": {
             "SeraphinaMultilingual": {
                 "name": "SeraphinaMultilingual",
                 "shortName": "de-DE-SeraphinaMultilingualNeural"
@@ -798,7 +798,7 @@ export default {
                 "shortName": "de-DE-KillianNeural"
             }
         },
-        "Switzerland": {
+        "瑞士": {
             "Jan": {
                 "name": "Jan",
                 "shortName": "de-CH-JanNeural"
@@ -809,8 +809,8 @@ export default {
             }
         }
     },
-    "Greek": {
-        "Greece": {
+    "希腊语": {
+        "希腊": {
             "Athina": {
                 "name": "Athina",
                 "shortName": "el-GR-AthinaNeural"
@@ -821,8 +821,8 @@ export default {
             }
         }
     },
-    "Gujarati": {
-        "India": {
+    "古吉拉特语": {
+        "印度": {
             "Dhwani": {
                 "name": "Dhwani",
                 "shortName": "gu-IN-DhwaniNeural"
@@ -833,8 +833,8 @@ export default {
             }
         }
     },
-    "Hebrew": {
-        "Israel": {
+    "希伯来语": {
+        "以色列": {
             "Avri": {
                 "name": "Avri",
                 "shortName": "he-IL-AvriNeural"
@@ -845,8 +845,8 @@ export default {
             }
         }
     },
-    "Hindi": {
-        "India": {
+    "印地语": {
+        "印度": {
             "Madhur": {
                 "name": "Madhur",
                 "shortName": "hi-IN-MadhurNeural"
@@ -857,8 +857,8 @@ export default {
             }
         }
     },
-    "Hungarian": {
-        "Hungary": {
+    "匈牙利语": {
+        "匈牙利": {
             "Noemi": {
                 "name": "Noemi",
                 "shortName": "hu-HU-NoemiNeural"
@@ -869,8 +869,8 @@ export default {
             }
         }
     },
-    "Icelandic": {
-        "Iceland": {
+    "冰岛语": {
+        "冰岛": {
             "Gudrun": {
                 "name": "Gudrun",
                 "shortName": "is-IS-GudrunNeural"
@@ -881,8 +881,8 @@ export default {
             }
         }
     },
-    "Indonesian": {
-        "Indonesia": {
+    "印度尼西亚语": {
+        "印度尼西亚": {
             "Ardi": {
                 "name": "Ardi",
                 "shortName": "id-ID-ArdiNeural"
@@ -893,8 +893,8 @@ export default {
             }
         }
     },
-    "Inuktitut": {
-        "Latin, Canada": {
+    "因纽特语": {
+        "加拿大": {
             "Siqiniq": {
                 "name": "Siqiniq",
                 "shortName": "iu-Latn-CA-SiqiniqNeural"
@@ -904,7 +904,7 @@ export default {
                 "shortName": "iu-Latn-CA-TaqqiqNeural"
             }
         },
-        "Syllabics, Canada": {
+        "加拿大（Syllabics, Canada）": {
             "Siqiniq": {
                 "name": "Siqiniq",
                 "shortName": "iu-Cans-CA-SiqiniqNeural"
@@ -915,8 +915,8 @@ export default {
             }
         }
     },
-    "Irish": {
-        "Ireland": {
+    "爱尔兰语": {
+        "爱尔兰": {
             "Colm": {
                 "name": "Colm",
                 "shortName": "ga-IE-ColmNeural"
@@ -927,8 +927,8 @@ export default {
             }
         }
     },
-    "Italian": {
-        "Italy": {
+    "意大利语": {
+        "意大利": {
             "GiuseppeMultilingual": {
                 "name": "GiuseppeMultilingual",
                 "shortName": "it-IT-GiuseppeMultilingualNeural"
@@ -947,8 +947,8 @@ export default {
             }
         }
     },
-    "Japanese": {
-        "Japan": {
+    "日语": {
+        "日本": {
             "Keita": {
                 "name": "Keita",
                 "shortName": "ja-JP-KeitaNeural"
@@ -959,8 +959,8 @@ export default {
             }
         }
     },
-    "Javanese": {
-        "Indonesia": {
+    "爪哇语": {
+        "印度尼西亚": {
             "Dimas": {
                 "name": "Dimas",
                 "shortName": "jv-ID-DimasNeural"
@@ -971,8 +971,8 @@ export default {
             }
         }
     },
-    "Kannada": {
-        "India": {
+    "卡纳达语": {
+        "印度": {
             "Gagan": {
                 "name": "Gagan",
                 "shortName": "kn-IN-GaganNeural"
@@ -983,8 +983,8 @@ export default {
             }
         }
     },
-    "Kazakh": {
-        "Kazakhstan": {
+    "哈萨克语": {
+        "哈萨克斯坦": {
             "Aigul": {
                 "name": "Aigul",
                 "shortName": "kk-KZ-AigulNeural"
@@ -995,8 +995,8 @@ export default {
             }
         }
     },
-    "Khmer": {
-        "Cambodia": {
+    "高棉语": {
+        "柬埔寨": {
             "Piseth": {
                 "name": "Piseth",
                 "shortName": "km-KH-PisethNeural"
@@ -1007,8 +1007,8 @@ export default {
             }
         }
     },
-    "Korean": {
-        "Korea": {
+    "韩语": {
+        "韩国": {
             "HyunsuMultilingual": {
                 "name": "HyunsuMultilingual",
                 "shortName": "ko-KR-HyunsuMultilingualNeural"
@@ -1023,8 +1023,8 @@ export default {
             }
         }
     },
-    "Lao": {
-        "Laos": {
+    "老挝语": {
+        "老挝": {
             "Chanthavong": {
                 "name": "Chanthavong",
                 "shortName": "lo-LA-ChanthavongNeural"
@@ -1035,8 +1035,8 @@ export default {
             }
         }
     },
-    "Latvian": {
-        "Latvia": {
+    "拉脱维亚语": {
+        "拉脱维亚": {
             "Everita": {
                 "name": "Everita",
                 "shortName": "lv-LV-EveritaNeural"
@@ -1047,8 +1047,8 @@ export default {
             }
         }
     },
-    "Lithuanian": {
-        "Lithuania": {
+    "立陶宛语": {
+        "立陶宛": {
             "Leonas": {
                 "name": "Leonas",
                 "shortName": "lt-LT-LeonasNeural"
@@ -1059,8 +1059,8 @@ export default {
             }
         }
     },
-    "Macedonian": {
-        "North Macedonia": {
+    "马其顿语": {
+        "北马其顿": {
             "Aleksandar": {
                 "name": "Aleksandar",
                 "shortName": "mk-MK-AleksandarNeural"
@@ -1071,8 +1071,8 @@ export default {
             }
         }
     },
-    "Malay": {
-        "Malaysia": {
+    "马来语": {
+        "马来西亚": {
             "Osman": {
                 "name": "Osman",
                 "shortName": "ms-MY-OsmanNeural"
@@ -1083,8 +1083,8 @@ export default {
             }
         }
     },
-    "Malayalam": {
-        "India": {
+    "马拉雅拉姆语": {
+        "印度": {
             "Midhun": {
                 "name": "Midhun",
                 "shortName": "ml-IN-MidhunNeural"
@@ -1095,8 +1095,8 @@ export default {
             }
         }
     },
-    "Maltese": {
-        "Malta": {
+    "马耳他语": {
+        "马耳他": {
             "Grace": {
                 "name": "Grace",
                 "shortName": "mt-MT-GraceNeural"
@@ -1107,8 +1107,8 @@ export default {
             }
         }
     },
-    "Marathi": {
-        "India": {
+    "马拉地语": {
+        "印度": {
             "Aarohi": {
                 "name": "Aarohi",
                 "shortName": "mr-IN-AarohiNeural"
@@ -1119,8 +1119,8 @@ export default {
             }
         }
     },
-    "Mongolian": {
-        "Mongolia": {
+    "蒙古语": {
+        "蒙古": {
             "Bataa": {
                 "name": "Bataa",
                 "shortName": "mn-MN-BataaNeural"
@@ -1131,8 +1131,8 @@ export default {
             }
         }
     },
-    "Nepali": {
-        "Nepal": {
+    "尼泊尔语": {
+        "尼泊尔": {
             "Hemkala": {
                 "name": "Hemkala",
                 "shortName": "ne-NP-HemkalaNeural"
@@ -1143,22 +1143,22 @@ export default {
             }
         }
     },
-    "Norwegian": {
-        "Bokmål Norway": {
+    "书面挪威语": {
+        "挪威": {
             "Finn": {
                 "name": "Finn",
                 "shortName": "nb-NO-FinnNeural"
             }
         },
-        "Bokmål, Norway": {
+        "挪威（Bokmål, Norway）": {
             "Pernille": {
                 "name": "Pernille",
                 "shortName": "nb-NO-PernilleNeural"
             }
         }
     },
-    "Pashto": {
-        "Afghanistan": {
+    "普什图语": {
+        "阿富汗": {
             "GulNawaz": {
                 "name": "GulNawaz",
                 "shortName": "ps-AF-GulNawazNeural"
@@ -1169,8 +1169,8 @@ export default {
             }
         }
     },
-    "Persian": {
-        "Iran": {
+    "波斯语": {
+        "伊朗": {
             "Dilara": {
                 "name": "Dilara",
                 "shortName": "fa-IR-DilaraNeural"
@@ -1181,8 +1181,8 @@ export default {
             }
         }
     },
-    "Polish": {
-        "Poland": {
+    "波兰语": {
+        "波兰": {
             "Marek": {
                 "name": "Marek",
                 "shortName": "pl-PL-MarekNeural"
@@ -1193,8 +1193,8 @@ export default {
             }
         }
     },
-    "Portuguese": {
-        "Brazil": {
+    "葡萄牙语": {
+        "巴西": {
             "ThalitaMultilingual": {
                 "name": "ThalitaMultilingual",
                 "shortName": "pt-BR-ThalitaMultilingualNeural"
@@ -1208,7 +1208,7 @@ export default {
                 "shortName": "pt-BR-FranciscaNeural"
             }
         },
-        "Portugal": {
+        "葡萄牙": {
             "Duarte": {
                 "name": "Duarte",
                 "shortName": "pt-PT-DuarteNeural"
@@ -1219,8 +1219,8 @@ export default {
             }
         }
     },
-    "Romanian": {
-        "Romania": {
+    "罗马尼亚语": {
+        "罗马尼亚": {
             "Alina": {
                 "name": "Alina",
                 "shortName": "ro-RO-AlinaNeural"
@@ -1231,8 +1231,8 @@ export default {
             }
         }
     },
-    "Russian": {
-        "Russia": {
+    "俄语": {
+        "俄罗斯": {
             "Dmitry": {
                 "name": "Dmitry",
                 "shortName": "ru-RU-DmitryNeural"
@@ -1243,8 +1243,8 @@ export default {
             }
         }
     },
-    "Serbian": {
-        "Serbia": {
+    "塞尔维亚语": {
+        "塞尔维亚": {
             "Nicholas": {
                 "name": "Nicholas",
                 "shortName": "sr-RS-NicholasNeural"
@@ -1255,8 +1255,8 @@ export default {
             }
         }
     },
-    "Sinhala": {
-        "Sri Lanka": {
+    "僧伽罗语": {
+        "斯里兰卡": {
             "Sameera": {
                 "name": "Sameera",
                 "shortName": "si-LK-SameeraNeural"
@@ -1267,8 +1267,8 @@ export default {
             }
         }
     },
-    "Slovak": {
-        "Slovakia": {
+    "斯洛伐克语": {
+        "斯洛伐克": {
             "Lukas": {
                 "name": "Lukas",
                 "shortName": "sk-SK-LukasNeural"
@@ -1279,8 +1279,8 @@ export default {
             }
         }
     },
-    "Slovenian": {
-        "Slovenia": {
+    "斯洛文尼亚语": {
+        "斯洛文尼亚": {
             "Petra": {
                 "name": "Petra",
                 "shortName": "sl-SI-PetraNeural"
@@ -1291,8 +1291,8 @@ export default {
             }
         }
     },
-    "Somali": {
-        "Somalia": {
+    "索马里语": {
+        "索马里": {
             "Muuse": {
                 "name": "Muuse",
                 "shortName": "so-SO-MuuseNeural"
@@ -1303,8 +1303,8 @@ export default {
             }
         }
     },
-    "Spanish": {
-        "Argentina": {
+    "西班牙语": {
+        "阿根廷": {
             "Elena": {
                 "name": "Elena",
                 "shortName": "es-AR-ElenaNeural"
@@ -1314,7 +1314,7 @@ export default {
                 "shortName": "es-AR-TomasNeural"
             }
         },
-        "Bolivia": {
+        "玻利维亚": {
             "Marcelo": {
                 "name": "Marcelo",
                 "shortName": "es-BO-MarceloNeural"
@@ -1324,7 +1324,7 @@ export default {
                 "shortName": "es-BO-SofiaNeural"
             }
         },
-        "Chile": {
+        "智利": {
             "Catalina": {
                 "name": "Catalina",
                 "shortName": "es-CL-CatalinaNeural"
@@ -1334,7 +1334,7 @@ export default {
                 "shortName": "es-CL-LorenzoNeural"
             }
         },
-        "Colombia": {
+        "哥伦比亚": {
             "Gonzalo": {
                 "name": "Gonzalo",
                 "shortName": "es-CO-GonzaloNeural"
@@ -1348,7 +1348,7 @@ export default {
                 "shortName": "es-ES-XimenaNeural"
             }
         },
-        "Costa Rica": {
+        "哥斯达黎加": {
             "Juan": {
                 "name": "Juan",
                 "shortName": "es-CR-JuanNeural"
@@ -1358,7 +1358,7 @@ export default {
                 "shortName": "es-CR-MariaNeural"
             }
         },
-        "Cuba": {
+        "古巴": {
             "Belkys": {
                 "name": "Belkys",
                 "shortName": "es-CU-BelkysNeural"
@@ -1368,7 +1368,7 @@ export default {
                 "shortName": "es-CU-ManuelNeural"
             }
         },
-        "Dominican Republic": {
+        "多米尼加共和国": {
             "Emilio": {
                 "name": "Emilio",
                 "shortName": "es-DO-EmilioNeural"
@@ -1378,7 +1378,7 @@ export default {
                 "shortName": "es-DO-RamonaNeural"
             }
         },
-        "Ecuador": {
+        "厄瓜多尔": {
             "Andrea": {
                 "name": "Andrea",
                 "shortName": "es-EC-AndreaNeural"
@@ -1388,7 +1388,7 @@ export default {
                 "shortName": "es-EC-LuisNeural"
             }
         },
-        "El Salvador": {
+        "萨尔瓦多": {
             "Lorena": {
                 "name": "Lorena",
                 "shortName": "es-SV-LorenaNeural"
@@ -1398,7 +1398,7 @@ export default {
                 "shortName": "es-SV-RodrigoNeural"
             }
         },
-        "Equatorial Guinea": {
+        "赤道几内亚": {
             "Javier": {
                 "name": "Javier",
                 "shortName": "es-GQ-JavierNeural"
@@ -1408,7 +1408,7 @@ export default {
                 "shortName": "es-GQ-TeresaNeural"
             }
         },
-        "Guatemala": {
+        "危地马拉": {
             "Andres": {
                 "name": "Andres",
                 "shortName": "es-GT-AndresNeural"
@@ -1418,7 +1418,7 @@ export default {
                 "shortName": "es-GT-MartaNeural"
             }
         },
-        "Honduras": {
+        "洪都拉斯": {
             "Carlos": {
                 "name": "Carlos",
                 "shortName": "es-HN-CarlosNeural"
@@ -1428,7 +1428,7 @@ export default {
                 "shortName": "es-HN-KarlaNeural"
             }
         },
-        "Mexico": {
+        "墨西哥": {
             "Dalia": {
                 "name": "Dalia",
                 "shortName": "es-MX-DaliaNeural"
@@ -1438,7 +1438,7 @@ export default {
                 "shortName": "es-MX-JorgeNeural"
             }
         },
-        "Nicaragua": {
+        "尼加拉瓜": {
             "Federico": {
                 "name": "Federico",
                 "shortName": "es-NI-FedericoNeural"
@@ -1448,7 +1448,7 @@ export default {
                 "shortName": "es-NI-YolandaNeural"
             }
         },
-        "Panama": {
+        "巴拿马": {
             "Margarita": {
                 "name": "Margarita",
                 "shortName": "es-PA-MargaritaNeural"
@@ -1458,7 +1458,7 @@ export default {
                 "shortName": "es-PA-RobertoNeural"
             }
         },
-        "Paraguay": {
+        "巴拉圭": {
             "Mario": {
                 "name": "Mario",
                 "shortName": "es-PY-MarioNeural"
@@ -1468,7 +1468,7 @@ export default {
                 "shortName": "es-PY-TaniaNeural"
             }
         },
-        "Peru": {
+        "秘鲁": {
             "Alex": {
                 "name": "Alex",
                 "shortName": "es-PE-AlexNeural"
@@ -1478,7 +1478,7 @@ export default {
                 "shortName": "es-PE-CamilaNeural"
             }
         },
-        "Puerto Rico": {
+        "波多黎各": {
             "Karina": {
                 "name": "Karina",
                 "shortName": "es-PR-KarinaNeural"
@@ -1488,7 +1488,7 @@ export default {
                 "shortName": "es-PR-VictorNeural"
             }
         },
-        "Spain": {
+        "西班牙": {
             "Alvaro": {
                 "name": "Alvaro",
                 "shortName": "es-ES-AlvaroNeural"
@@ -1498,7 +1498,7 @@ export default {
                 "shortName": "es-ES-ElviraNeural"
             }
         },
-        "United States": {
+        "美国": {
             "Alonso": {
                 "name": "Alonso",
                 "shortName": "es-US-AlonsoNeural"
@@ -1508,7 +1508,7 @@ export default {
                 "shortName": "es-US-PalomaNeural"
             }
         },
-        "Uruguay": {
+        "乌拉圭": {
             "Mateo": {
                 "name": "Mateo",
                 "shortName": "es-UY-MateoNeural"
@@ -1518,7 +1518,7 @@ export default {
                 "shortName": "es-UY-ValentinaNeural"
             }
         },
-        "Venezuela": {
+        "委内瑞拉": {
             "Paola": {
                 "name": "Paola",
                 "shortName": "es-VE-PaolaNeural"
@@ -1529,8 +1529,8 @@ export default {
             }
         }
     },
-    "Sundanese": {
-        "Indonesia": {
+    "巽他语": {
+        "印度尼西亚": {
             "Jajang": {
                 "name": "Jajang",
                 "shortName": "su-ID-JajangNeural"
@@ -1541,8 +1541,8 @@ export default {
             }
         }
     },
-    "Swahili": {
-        "Kenya": {
+    "斯瓦希里语": {
+        "肯尼亚": {
             "Rafiki": {
                 "name": "Rafiki",
                 "shortName": "sw-KE-RafikiNeural"
@@ -1552,7 +1552,7 @@ export default {
                 "shortName": "sw-KE-ZuriNeural"
             }
         },
-        "Tanzania": {
+        "坦桑尼亚": {
             "Daudi": {
                 "name": "Daudi",
                 "shortName": "sw-TZ-DaudiNeural"
@@ -1563,8 +1563,8 @@ export default {
             }
         }
     },
-    "Swedish": {
-        "Sweden": {
+    "瑞典语": {
+        "瑞典": {
             "Mattias": {
                 "name": "Mattias",
                 "shortName": "sv-SE-MattiasNeural"
@@ -1575,8 +1575,8 @@ export default {
             }
         }
     },
-    "Tamil": {
-        "India": {
+    "泰米尔语": {
+        "印度": {
             "Pallavi": {
                 "name": "Pallavi",
                 "shortName": "ta-IN-PallaviNeural"
@@ -1586,7 +1586,7 @@ export default {
                 "shortName": "ta-IN-ValluvarNeural"
             }
         },
-        "Malaysia": {
+        "马来西亚": {
             "Kani": {
                 "name": "Kani",
                 "shortName": "ta-MY-KaniNeural"
@@ -1596,7 +1596,7 @@ export default {
                 "shortName": "ta-MY-SuryaNeural"
             }
         },
-        "Singapore": {
+        "新加坡": {
             "Anbu": {
                 "name": "Anbu",
                 "shortName": "ta-SG-AnbuNeural"
@@ -1606,7 +1606,7 @@ export default {
                 "shortName": "ta-SG-VenbaNeural"
             }
         },
-        "Sri Lanka": {
+        "斯里兰卡": {
             "Kumar": {
                 "name": "Kumar",
                 "shortName": "ta-LK-KumarNeural"
@@ -1617,8 +1617,8 @@ export default {
             }
         }
     },
-    "Telugu": {
-        "India": {
+    "泰卢固语": {
+        "印度": {
             "Mohan": {
                 "name": "Mohan",
                 "shortName": "te-IN-MohanNeural"
@@ -1629,8 +1629,8 @@ export default {
             }
         }
     },
-    "Thai": {
-        "Thailand": {
+    "泰语": {
+        "泰国": {
             "Niwat": {
                 "name": "Niwat",
                 "shortName": "th-TH-NiwatNeural"
@@ -1641,22 +1641,22 @@ export default {
             }
         }
     },
-    "Turkish": {
-        "Turkey": {
+    "土耳其语": {
+        "土耳其": {
             "Emel": {
                 "name": "Emel",
                 "shortName": "tr-TR-EmelNeural"
             }
         },
-        "Türkiye": {
+        "土耳其（Türkiye）": {
             "Ahmet": {
                 "name": "Ahmet",
                 "shortName": "tr-TR-AhmetNeural"
             }
         }
     },
-    "Ukrainian": {
-        "Ukraine": {
+    "乌克兰语": {
+        "乌克兰": {
             "Ostap": {
                 "name": "Ostap",
                 "shortName": "uk-UA-OstapNeural"
@@ -1667,8 +1667,8 @@ export default {
             }
         }
     },
-    "Urdu": {
-        "India": {
+    "乌尔都语": {
+        "印度": {
             "Gul": {
                 "name": "Gul",
                 "shortName": "ur-IN-GulNeural"
@@ -1678,7 +1678,7 @@ export default {
                 "shortName": "ur-IN-SalmanNeural"
             }
         },
-        "Pakistan": {
+        "巴基斯坦": {
             "Asad": {
                 "name": "Asad",
                 "shortName": "ur-PK-AsadNeural"
@@ -1689,8 +1689,8 @@ export default {
             }
         }
     },
-    "Uzbek": {
-        "Uzbekistan": {
+    "乌兹别克语": {
+        "乌兹别克斯坦": {
             "Madina": {
                 "name": "Madina",
                 "shortName": "uz-UZ-MadinaNeural"
@@ -1701,8 +1701,8 @@ export default {
             }
         }
     },
-    "Vietnamese": {
-        "Vietnam": {
+    "越南语": {
+        "越南": {
             "HoaiMy": {
                 "name": "HoaiMy",
                 "shortName": "vi-VN-HoaiMyNeural"
@@ -1713,8 +1713,8 @@ export default {
             }
         }
     },
-    "Welsh": {
-        "United Kingdom": {
+    "威尔士语": {
+        "英国": {
             "Aled": {
                 "name": "Aled",
                 "shortName": "cy-GB-AledNeural"
@@ -1725,8 +1725,8 @@ export default {
             }
         }
     },
-    "Zulu": {
-        "South Africa": {
+    "祖鲁语": {
+        "南非": {
             "Thando": {
                 "name": "Thando",
                 "shortName": "zu-ZA-ThandoNeural"

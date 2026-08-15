@@ -18,7 +18,7 @@ const perBrowserManifest: Record<string, Record<number, UserManifest>> = {
             default: "Ctrl+Shift+S",
             mac: "Command+Shift+S"
           },
-          description: "Speak selected text"
+          description: "朗读选中的文本"
         }
       },
       minimum_chrome_version: "116",
@@ -40,7 +40,7 @@ const perBrowserManifest: Record<string, Record<number, UserManifest>> = {
             default: "Ctrl+Shift+F",
             mac: "Command+Shift+F"
           },
-          description: "Speak selected text"
+          description: "朗读选中的文本"
         }
       },
     },
@@ -59,11 +59,12 @@ export default defineConfig({
     }
   }),
   manifest: ({ browser, manifestVersion }) => ({
-    name: "MS Edge TTS (Text to Speech)",
+    name: "MS Edge TTS（文本转语音）",
+    description: "使用 Microsoft Edge 在线语音朗读选中的文本。",
     author: "https://github.com/yacine-bens",
     homepage_url: "https://github.com/yacine-bens/MsEdge-TTS-Extension.git",
     action: {
-      "default_title": "MS Edge TTS"
+      "default_title": "MS Edge TTS（文本转语音）"
     },
     ...perBrowserManifest[browser][manifestVersion],
   })
